@@ -225,7 +225,6 @@ resource "aws_db_instance" "sql2022_dev" {
   tags = {
     Name         = local.new_instance_identifier
     app          = local.app_name
-    run-schedule = "US/Eastern:suspend-only"
   }
 
   lifecycle {
